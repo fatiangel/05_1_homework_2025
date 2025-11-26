@@ -1,6 +1,18 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css');
+/* 你的其他自訂CSS規則 */
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
 h1{
     color: blue;
     text-align: center;
+}
 }
 
 p{
